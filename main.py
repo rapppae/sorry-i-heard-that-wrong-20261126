@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Sorry, I Heard That Wrong".
-Entry text (v1): Sorry, I heard 'order 400 rubber ducks' when you said 'set a timer'. They arrive Tuesday. You're welcome?
+Entry text (revised v2): Sorry, I heard 'order 400 rubber ducks' when you said 'play some jazz'. They arrive Tuesday and I cannot cancel them.
 Limit: 140 characters. No trailing newline is written.
 """
 import os
-ENTRY = "Sorry, I heard 'order 400 rubber ducks' when you said 'set a timer'. They arrive Tuesday. You're welcome?"
+ENTRY = "Sorry, I heard 'order 400 rubber ducks' when you said 'play some jazz'. They arrive Tuesday and I cannot cancel them."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
